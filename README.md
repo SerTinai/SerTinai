@@ -1,17 +1,16 @@
 # Hi 👋, I'm Muhammed Köroğlu
 
-💻 .NET Software Developer | System & Network Tools  
-🔐 Cyber Security & Malware Analysis Enthusiast  
+### Backend Developer (.NET) | Cyber Security Enthusiast
 
----
+I build secure backend systems, desktop applications and system tools using **C#**, **ASP.NET Core**, **SQL Server** and **Python**.
  
-## 🚀 About Me
+🎯 Currently focusing on:
 
-- 💻 I develop system-level tools and utilities using **C# and .NET**
-- 🌐 I build **network logging and monitoring applications**
-- 🔍 Interested in **malware analysis and cybersecurity**
-- ⚡ Focused on solving **real-world system problems**
-- 📈 Continuously improving my skills in software development and system design
+- Secure Software Development
+- System Programming
+- Malware Analysis
+- Digital Forensics
+- Open Source
 
 ---
 
