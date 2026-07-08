@@ -16,19 +16,27 @@ I build secure backend systems, desktop applications and system tools using **C#
 
 ## 🔥 Featured Projects
 
-### 🔹 NetworkLogger
-Real-time network logging and monitoring tool for analyzing network traffic.
+### 🛡️ GETHash256
 
-### 🔹 GETHash256
-Static malware analysis tool using hashing and heuristic analysis.
+Static malware analysis tool developed with **C#** and **.NET**.
 
-### 🔹 ParrotOS Safe System Updater
-Secure Linux update tool with validation and logging.
+**Highlights**
+- SHA-256 Hash Calculation
+- String Extraction (ASCII & Unicode)
+- JSON Report Generation
+- Modular Architecture
 
-### 🔹 ParrotOS System Recovery
-System recovery and repair utility for Linux systems.
-
+🔗 Repository: https://github.com/SerTinai/GETHash256
 ---
+
+## 🚀 Currently Working On
+
+- 🔭 Building a **MAUI Blazor Hybrid** application with **ASP.NET Core Web API** and **SQL Server**
+- 🌱 Improving my knowledge in **Clean Architecture**, **System Design**, and **Cyber Security**
+- 🤝 Contributing to **Open Source** projects
+
+------
+
 
 ## 🛠️ Tech Stack
 
@@ -60,4 +68,24 @@ Windows | Linux
 
 - 🚀 Completing NetworkLogger  
 - 🧠 Improving system-level development skills  
-- 📈 Building strong portfolio projects  
+- 📈 Building strong portfolio projects
+
+-----
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SerTinai&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerTinai&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SerTinai&theme=github-dark&hide_border=true" />
+</p>
+
+
+
+
+
+
